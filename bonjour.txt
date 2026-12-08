@@ -1,1 +1,2 @@
 Bonjour
+Ceci est un test pour vérifier la mise à jour du dépôt distant à la suite d'une modification sur le dépôt local
